@@ -1,25 +1,41 @@
-# FPS 刀具检视图鉴 · CS2 原动作渲染
+# FPS 刀具检视图鉴
 
-收录本地图鉴全部 **22 款 CS2 刀型** （包括两把阵营默认刀），共 **33 段独立检视**，有标准检视和可用的其他独立变体。网站只按需载入所选视频。
+在浏览器里回放、观察和同步对比 **CS2** 的游戏内近战装备检视动画。交互演示是实际图鉴，不是预录视频；前端不依赖 CDN、服务器 API 或安装步骤。
 
-画面是用实际 CS2 检视动作数据做的固定机位渲染，**不是游戏录屏**。不提供原始模型、骨骼动画、纹理或游戏全景；不包含其他游戏素材。九段检视／切出衔接和二十九段出刀不是独立检视动作，未纳入此版本。
+[![实际 3D 图鉴截图：蝴蝶刀标准检视和变体 2 的同步对比](./docs/assets/interactive-preview.jpg)](./docs/play.html)
 
-![图鉴界面截图：蝴蝶刀与 M9 刺刀的标准检视在 50% 时分别显示 2.05 和 3.10 秒](./docs/assets/compare-preview.jpg)
+图为交互图鉴的实际界面，不是游戏录屏。点击图片可打开可玩的图鉴。
 
-*图鉴实际对比界面。画面为固定机位渲染，不是游戏录屏。*
+本包只含 CS2；22 款刀型、检视与出刀数据沿用实机骨骼采样。交互预览使用中性场景，不含游戏场景全景或外观图集。
 
-- **对比**：A、B 可选择同一把刀的不同动作，也可选择不同刀型。相同片段只显示一次。互换及切换动作时可保留当前进度；换 A 刀型则从头开始。
-- **体验**：GitHub Pages 启用后可从站点打开，也可下载项目后打开 [docs/index.html](./docs/index.html)。主页按钮仅在点击后载入演示，不预下载全部视频。
-- **范围**：这里只展示固定机位片段，不能自由环视或触发动态出刀。本地完整版是独立文件。
+## 快速体验
 
-非官方、非商业演示。游戏和源素材权利归原权利人。模型来源为 CS2VIEWER 的 CS2 资产，动作来自 Valve 游戏数据，背景为原创抽象背景。Git 历史只保存成片和页面代码。
+- **项目主页**：站点已启用时，从仓库右栏的 Pages 链接打开；也可本地打开 [index.html](./docs/index.html)。主页的「独立打开图鉴」会打开只显示图鉴的页面。
+- **独立图鉴**：下载 [demo/index.html](./docs/demo/index.html)，双击即可使用核心检视和对比功能。浏览器里的 GitHub 源文件页面不是可玩的预览。参考视频是可选链接，可能需要联网。
+- **推荐试法**：选 CS2 的「蝴蝶刀」，点「并排对比」，再给 B 选择「变体 2」。拖到 50%，A 显示 2.05 秒，B 显示 2.25 秒；互换 A/B 后进度不变，选回相同动作后合并画面。
+
+## 本地预览
+
+可直接打开主页，或在这个目录启动仅本机可见的静态服务器：
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+然后访问 `http://127.0.0.1:8000/`。收藏仅保存在当前浏览器中；本地单文件和托管站点的收藏不互通。
+
+## 版本维护
+
+`docs/demo/index.html` 始终是经验证的当前单文件。新版本只替换它，并更新 `docs/assets/release.js` 的日期。验证主页和独立入口后再提交；历史留在 Git，不另存旧版目录。见[更新步骤](./RELEASE.md)。
+
+## 说明
+
+这是非官方游戏动画档案。游戏名称、商标和原游戏素材归各权利人所有；图鉴内有来源入口。此仓库不为嵌入的第三方素材授予任何新许可。
 
 ## English
 
-**FPS Knife Inspect Atlas** is an unofficial, non-commercial viewer for **22 CS2 knife types and 33 standalone inspect clips**, including both default knives and alternate animations where available.
+The **interactive CS2 edition** contains **22 knife types**. Rotate the view, trigger equip and inspect animations, save favorites, and compare two clips side by side. Valorant is not included. This edition uses a neutral scene without the original panorama or catalog thumbnails.
 
-- **Try it locally:** Download and extract the repository, then open [`docs/index.html`](./docs/index.html) in your browser. Select **体验交互演示** to load the player.
-- **Compare two clips:** Choose different knives or different animations for the same knife. Play, pause, scrub both clips at the same percentage, slow them down, or swap A/B without losing your place. At 50%, the Butterfly Knife and M9 Bayonet in the screenshot are at 2.05 s and 3.10 s respectively.
-- **What this version includes:** Fixed-camera renders made from CS2 inspect animation data, not footage recorded in the game. This public edition has no free camera, live equip animations, or downloadable source models, textures, skeletal tracks, or game environments.
+Open [`docs/index.html`](./docs/index.html) after extracting the repository, or visit the site once GitHub Pages is enabled. For a quick A/B test, pick the Butterfly Knife and compare its standard inspect with Variant 2. At 50%, the two actions are at 2.05 s and 2.25 s respectively.
 
-Game content belongs to its respective rights holders. This repository contains only the rendered clips and the web viewer.
+This is an unofficial, non-commercial fan project. Its screenshot shows the interactive browser viewer, not a game recording. Game assets and trademarks belong to their respective rights holders.
