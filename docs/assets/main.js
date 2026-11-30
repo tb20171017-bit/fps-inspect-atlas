@@ -7,7 +7,7 @@ let frame;
 open.addEventListener("click",()=>{
  if(frame)return;
  frame=document.createElement("iframe");
- frame.title="CS2 蝴蝶刀检视对比";
+ frame.title="CS2 刀型检视对比";
  frame.src=document.getElementById("standalone-link").getAttribute("href");
  frame.addEventListener("load",()=>{status.textContent="演示已打开。";},{once:true});
  open.setAttribute("aria-expanded","true");placeholder.hidden=true;host.hidden=false;toolbar.hidden=false;
