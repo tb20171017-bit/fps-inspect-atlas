@@ -2,7 +2,9 @@
 
 **当前版本 / Current version: `v1.1.0`** · [更新记录 / Changelog](./CHANGELOG.md) · [提交历史 / Commits](https://github.com/tb20171017-bit/fps-inspect-atlas/commits/main/)
 
-在浏览器里回放、观察和同步对比 **CS2** 的游戏内近战装备检视动画。交互演示是实际图鉴，不是预录视频；前端不依赖 CDN、服务器 API 或安装步骤。
+## 项目简介
+
+这是一个非官方的 **CS2 刀具检视图鉴**，在浏览器里查看 22 款刀型的切刀和检视动作。可以自由环视、收藏刀型，或把同一把刀的两个动作放在一起对比。无需安装，单文件可离线使用。
 
 ![实际 3D 图鉴截图：蝴蝶刀标准检视和变体 2 的同步对比](./docs/assets/interactive-preview.jpg)
 
@@ -32,7 +34,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 
 ## 说明
 
-这是非官方游戏动画档案。游戏名称、商标和原游戏素材归各权利人所有；图鉴内有来源入口。此仓库不为嵌入的第三方素材授予任何新许可。
+项目原创代码和文档采用 [MIT 许可证](./LICENSE)。CS2 游戏素材、截图里的游戏画面及商标不在 MIT 范围内，详见[许可范围](./LICENSE-SCOPE.md)。
 
 ## English
 
@@ -41,3 +43,5 @@ The **interactive CS2 edition** contains **22 knife types**. Rotate the view, tr
 Open [`docs/index.html`](./docs/index.html) after extracting the repository, or visit the site once GitHub Pages is enabled. For a quick A/B test, pick the Butterfly Knife and compare its standard inspect with Variant 2. Use the 25%, 50%, and 75% buttons for quick comparisons. At 50%, the two actions are at 2.05 s and 2.25 s respectively.
 
 This is an unofficial, non-commercial fan project. Its screenshot shows the interactive browser viewer, not a game recording. Game assets and trademarks belong to their respective rights holders.
+
+Original project code and documentation are available under the [MIT License](./LICENSE). Third-party game assets, game imagery, and trademarks are excluded; see [License scope](./LICENSE-SCOPE.md).
