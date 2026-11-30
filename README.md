@@ -2,9 +2,9 @@
 
 在浏览器里回放、观察和同步对比 **CS2** 的游戏内近战装备检视动画。交互演示是实际图鉴，不是预录视频；前端不依赖 CDN、服务器 API 或安装步骤。
 
-[![实际 3D 图鉴截图：蝴蝶刀标准检视和变体 2 的同步对比](./docs/assets/interactive-preview.jpg)](./docs/play.html)
+![实际 3D 图鉴截图：蝴蝶刀标准检视和变体 2 的同步对比](./docs/assets/interactive-preview.jpg)
 
-图为交互图鉴的实际界面，不是游戏录屏。点击图片可打开可玩的图鉴。
+图为交互图鉴的实际界面，不是游戏录屏。要操作图鉴，请按下方的本地或 Pages 入口打开。
 
 本包只含 CS2；22 款刀型、检视与出刀数据沿用实机骨骼采样。交互预览使用中性场景，不含游戏场景全景或外观图集。
 
@@ -12,14 +12,14 @@
 
 - **项目主页**：站点已启用时，从仓库右栏的 Pages 链接打开；也可本地打开 [index.html](./docs/index.html)。主页的「独立打开图鉴」会打开只显示图鉴的页面。
 - **独立图鉴**：下载 [demo/index.html](./docs/demo/index.html)，双击即可使用核心检视和对比功能。浏览器里的 GitHub 源文件页面不是可玩的预览。参考视频是可选链接，可能需要联网。
-- **推荐试法**：选 CS2 的「蝴蝶刀」，点「并排对比」，再给 B 选择「变体 2」。拖到 50%，A 显示 2.05 秒，B 显示 2.25 秒；互换 A/B 后进度不变，选回相同动作后合并画面。
+- **推荐试法**：选 CS2 的「蝴蝶刀」，点「并排对比」，再给 B 选择「变体 2」。点进度条下方的「50%」快捷按钮，A 显示 2.05 秒，B 显示 2.25 秒；互换 A/B 后进度不变，选回相同动作后合并画面。
 
 ## 本地预览
 
-可直接打开主页，或在这个目录启动仅本机可见的静态服务器：
+可直接打开主页，或在仓库根目录启动仅本机可见的静态服务器：
 
 ```sh
-python3 -m http.server 8000 --bind 127.0.0.1
+python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
 
 然后访问 `http://127.0.0.1:8000/`。收藏仅保存在当前浏览器中；本地单文件和托管站点的收藏不互通。
@@ -36,6 +36,6 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 The **interactive CS2 edition** contains **22 knife types**. Rotate the view, trigger equip and inspect animations, save favorites, and compare two clips side by side. Valorant is not included. This edition uses a neutral scene without the original panorama or catalog thumbnails.
 
-Open [`docs/index.html`](./docs/index.html) after extracting the repository, or visit the site once GitHub Pages is enabled. For a quick A/B test, pick the Butterfly Knife and compare its standard inspect with Variant 2. At 50%, the two actions are at 2.05 s and 2.25 s respectively.
+Open [`docs/index.html`](./docs/index.html) after extracting the repository, or visit the site once GitHub Pages is enabled. For a quick A/B test, pick the Butterfly Knife and compare its standard inspect with Variant 2. Use the 25%, 50%, and 75% buttons for quick comparisons. At 50%, the two actions are at 2.05 s and 2.25 s respectively.
 
 This is an unofficial, non-commercial fan project. Its screenshot shows the interactive browser viewer, not a game recording. Game assets and trademarks belong to their respective rights holders.
