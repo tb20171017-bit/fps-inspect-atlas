@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="在浏览器里在浏览器里回放并同步对比 CS2 蝴蝶刀的两段原动作渲染。">
+<meta name="color-scheme" content="dark">
+<title>FPS 刀具检视图鉴 · 游戏内动画档案</title>
+<link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./assets/style.css">
+<script src="./assets/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="site-head wrap">
+<a class="wordmark" href="./" aria-label="FPS 刀具检视图鉴首页"><img src="./assets/mark.svg" width="32" height="32" alt=""><span>检视图鉴<span class="wordmark-sub">INSPECT / ATLAS</span></span></a>
+<nav aria-label="站点导航"><a href="#demo">在线演示</a><a href="#features">功能</a><a href="https://github.com/tb20171017-bit/fps-inspect-atlas" rel="noopener">GitHub</a></nav>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="hero-title">
+<div class="hero-copy">
+<p class="eyebrow"><span class="signal" aria-hidden="true"></span> 真实动作 · 固定机位 <span class="eyebrow-rule"></span> 01 / ATLAS</p>
+<h1 id="hero-title">FPS 刀具<br><em>检视图鉴</em></h1>
+<p class="lead">把 CS2 蝴蝶刀的两段真实动作放在一起。同步拖动进度条，放慢细看，或互换 A/B。</p>
+<div class="hero-actions"><a class="btn primary" href="#demo">体验交互演示 <span aria-hidden="true">↓</span></a><a class="btn secondary" href="./demo/index.html" target="_blank" rel="noopener">独立打开图鉴 <span aria-hidden="true">↗</span><span class="sr">（新标签页）</span></a></div>
+<ul class="chips" aria-label="图鉴特性"><li>CS2 蝴蝶刀</li><li>同步 A/B</li><li>固定机位片段</li></ul>
+</div>
+<figure class="hero-visual">
+<img src="./assets/cover.svg" width="860" height="540" alt="标准检视与变体 2 的同步时间轴。进度 50% 时，A 是 2.05 秒，B 是 2.25 秒。">
+<figcaption><span>CS2 / 蝴蝶刀 / 同步进度示例</span><span>FIG. 01</span></figcaption>
+</figure>
+</section>
+<section id="demo" class="demo section wrap" aria-labelledby="demo-title">
+<div class="section-heading"><div><p class="eyebrow">01 / PLAYABLE DEMO</p><h2 id="demo-title">自己拖一次进度条。</h2><p>这两段片段由原图鉴按实际 CS2 动作渲染。虽然不再自由环视，你仍能同步拖动、慢放和比较。</p></div><a id="standalone-link" class="text-link" href="./demo/index.html" target="_blank" rel="noopener">在新标签页打开 <span aria-hidden="true">↗</span></a></div>
+<div class="viewer" id="viewer">
+<div class="viewer-top"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span>检视图鉴 / 交互演示</span><span class="version">固定机位</span></div>
+<div class="standby" id="demo-placeholder">
+<div class="standby-icon" aria-hidden="true"><img src="./assets/mark.svg" width="62" height="62" alt=""></div>
+<h3>先比较两段蝴蝶刀检视</h3>
+<p>标准检视和变体 2 已并排。拖到 50%，左边是 2.05 秒，右边是 2.25 秒。</p>
+<div class="standby-actions"><button class="btn primary" id="load-demo" type="button" hidden aria-expanded="false" aria-controls="demo-host">载入可玩的演示 <span aria-hidden="true">▶</span></button><a class="btn secondary" href="./demo/index.html" target="_blank" rel="noopener">直接打开 <span aria-hidden="true">↗</span></a></div>
+</div>
+<div id="demo-host" class="demo-host" hidden></div>
+<div id="demo-toolbar" class="demo-toolbar" hidden><p>手机上也可用上方链接独立打开，获得更大的操作空间。</p><button class="text-link" id="close-demo" type="button">关闭演示</button></div>
+<p id="demo-status" class="sr" role="status" aria-live="polite"></p>
+</div>
+</section>
+<section id="features" class="section wrap features" aria-labelledby="features-title">
+<div class="section-heading"><div><p class="eyebrow">02 / WHAT TO LOOK FOR</p><h2 id="features-title">三种看法。</h2></div></div>
+<div class="feature-grid">
+<article class="feature"><span class="feature-index">01 / FRAME</span><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M3 16h26M7 12v8m5-11v14m8-16v18m5-12v6"/><circle cx="16" cy="16" r="2"/></svg><h3>顺着动作看</h3><p>播放两段检视，或沿进度条定位，看清原速下容易错过的细节。</p></article>
+<article class="feature"><span class="feature-index">02 / COMPARE</span><svg aria-hidden="true" viewBox="0 0 32 32"><rect x="4" y="7" width="24" height="18" rx="2"/><path d="M16 7v18m-8-9h4m8 0h4"/></svg><h3>把两段放一起看</h3><p>这两段动作时长不同，按同一比例同步播放。互换 A/B 也不会跳进度。</p></article>
+<article class="feature"><span class="feature-index">03 / KEEP</span><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M10 5h12a2 2 0 012 2v20l-8-5-8 5V7a2 2 0 012-2z"/><path d="M13 12h6"/></svg><h3>从键盘操作</h3><p>Tab 到进度条后，可以用方向键微调，或用 Home、End 跳到两端。</p></article>
+</div>
+</section>
+</main>
+<footer class="wrap footer"><div><strong>FPS 刀具检视图鉴</strong><p>非官方固定机位演示。游戏名称及源动作相关权利归原权利人。此包不提供游戏模型、骨骼或纹理文件。</p></div><a href="#main">返回顶部 ↑</a></footer>
+</body>
+</html>
