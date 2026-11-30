@@ -13,3 +13,13 @@
 - **范围**：这里只展示固定机位片段，不能自由环视或触发动态出刀。本地完整版是独立文件。
 
 非官方、非商业演示。游戏和源素材权利归原权利人。模型来源为 CS2VIEWER 的 CS2 资产，动作来自 Valve 游戏数据，背景为原创抽象背景。Git 历史只保存成片和页面代码。
+
+## English
+
+**FPS Knife Inspect Atlas** is an unofficial, non-commercial viewer for **22 CS2 knife types and 33 standalone inspect clips**, including both default knives and alternate animations where available.
+
+- **Try it locally:** Download and extract the repository, then open [`docs/index.html`](./docs/index.html) in your browser. Select **体验交互演示** to load the player.
+- **Compare two clips:** Choose different knives or different animations for the same knife. Play, pause, scrub both clips at the same percentage, slow them down, or swap A/B without losing your place. At 50%, the Butterfly Knife and M9 Bayonet in the screenshot are at 2.05 s and 3.10 s respectively.
+- **What this version includes:** Fixed-camera renders made from CS2 inspect animation data, not footage recorded in the game. This public edition has no free camera, live equip animations, or downloadable source models, textures, skeletal tracks, or game environments.
+
+Game content belongs to its respective rights holders. This repository contains only the rendered clips and the web viewer.
