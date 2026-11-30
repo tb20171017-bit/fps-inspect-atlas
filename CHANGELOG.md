@@ -1,0 +1,16 @@
+# 更新记录 / Changelog
+
+## v1.1.0 · 2026-11-30
+
+- A/B 并排对比新增 **25%、50%、75%** 快捷定位。定位后暂停，互换两边保留进度。
+- 修正本地预览和文件校验说明。
+- Added quick seeks to side-by-side comparisons and corrected the local preview instructions.
+
+[查看本次功能提交 / Feature commit](https://github.com/tb20171017-bit/fps-inspect-atlas/commit/20971606468577f4d11b2fb9db8d919187be3f8a)
+
+## v1.0.0 · 2026-11-30
+
+- 首个 CS2 交互版：22 款刀型，支持环视、切刀、检视、收藏及 A/B 对比。不含《无畏契约》。
+- First interactive CS2 edition with 22 knife types, camera controls, equip and inspect actions, favorites, and A/B comparisons.
+
+[查看初版提交 / Initial commit](https://github.com/tb20171017-bit/fps-inspect-atlas/commit/2eabebcbc19223c7280e50c8f346f6496ee1b9dd)

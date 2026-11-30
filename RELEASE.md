@@ -1,11 +1,11 @@
 # 更新步骤
 
 1. 先在 Windows 上用 Chrome、Edge 验证最新版单文件。这一步通过才替换 `docs/demo/index.html`，按原始字节复制，不另存历史版本。
-2. 更新 `docs/assets/release.js` 的发布日期。用 SHA-256 核对 `docs/demo/index.html` 与已验证的原始产物完全一致：
+2. 更新页面及 `docs/assets/release.js` 的版本号和日期，并把同一版本写入 `README.md` 和 `CHANGELOG.md`。功能更新加次版本号，小修复加补丁号；未通过验收或没有改动时，不增加版本号。用 SHA-256 核对 `docs/demo/index.html` 与已验证的原始产物完全一致：
    - PowerShell：`Get-FileHash -Algorithm SHA256 -LiteralPath 'docs/demo/index.html'`
    - Linux：`sha256sum docs/demo/index.html`
 3. 从仓库根目录用 `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs` 预览主页，确认点击才加载演示；试玩「蝴蝶刀 → 并排对比 → B 选择变体 2」并在窄屏检查。确认「独立打开图鉴」和 HTML 下载也能正常用。原始 HTML 是 Windows-1252；托管时由浏览器按此编码打开，勿另存为 UTF-8。
-4. 在已授权的 GitHub 仓库和分支提交本次变更文件，提交说明写明用户能看见的变化。需要里程碑时再创建标签；不要为了留历史复制项目或旧版 HTML。部署配置和访问权限在仓库设置中单独管理。
+4. 在已授权的 GitHub 仓库和分支提交本次变更文件，提交说明写明版本号和用户能看见的变化。需要里程碑时再创建标签；不要为了留历史复制项目或旧版 HTML。部署配置和访问权限在仓库设置中单独管理。
 
 不要提交本机路径、凭据、浏览器测试资料或记录。发布到公开网页前，应确认图鉴内第三方游戏素材的再分发权限。
 

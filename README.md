@@ -1,5 +1,7 @@
 # FPS 刀具检视图鉴
 
+**当前版本 / Current version: `v1.1.0`** · [更新记录 / Changelog](./CHANGELOG.md) · [提交历史 / Commits](https://github.com/tb20171017-bit/fps-inspect-atlas/commits/main/)
+
 在浏览器里回放、观察和同步对比 **CS2** 的游戏内近战装备检视动画。交互演示是实际图鉴，不是预录视频；前端不依赖 CDN、服务器 API 或安装步骤。
 
 ![实际 3D 图鉴截图：蝴蝶刀标准检视和变体 2 的同步对比](./docs/assets/interactive-preview.jpg)
@@ -26,7 +28,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 
 ## 版本维护
 
-`docs/demo/index.html` 始终是经验证的当前单文件。新版本只替换它，并更新 `docs/assets/release.js` 的日期。验证主页和独立入口后再提交；历史留在 Git，不另存旧版目录。见[更新步骤](./RELEASE.md)。
+`docs/demo/index.html` 始终是经验证的当前单文件。新版本只替换它，并同步更新版本号、`docs/assets/release.js` 和 [CHANGELOG.md](./CHANGELOG.md)。验证主页和独立入口后再提交；历史留在 Git，不另存旧版目录。见[更新步骤](./RELEASE.md)。
 
 ## 说明
 
