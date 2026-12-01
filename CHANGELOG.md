@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## v1.1.1 · 2026-12-01
+
+- 下载后的单文件图鉴也会在左上角显示版本号，无需联网。
+- The downloaded standalone viewer now shows its version in the upper-left corner, even offline.
+
 ## v1.1.0 · 2026-11-30
 
 - A/B 并排对比新增 **25%、50%、75%** 快捷定位。定位后暂停，互换两边保留进度。

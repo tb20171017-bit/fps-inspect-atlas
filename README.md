@@ -1,6 +1,6 @@
 # FPS 刀具检视图鉴
 
-**当前版本 / Current version: `v1.1.0`** · [更新记录 / Changelog](./CHANGELOG.md) · [提交历史 / Commits](https://github.com/tb20171017-bit/fps-inspect-atlas/commits/main/)
+**当前版本 / Current version: `v1.1.1`** · [更新记录 / Changelog](./CHANGELOG.md) · [提交历史 / Commits](https://github.com/tb20171017-bit/fps-inspect-atlas/commits/main/)
 
 ## 项目简介
 
@@ -15,7 +15,7 @@
 ## 快速体验
 
 - **项目主页**：站点已启用时，从仓库右栏的 Pages 链接打开；也可本地打开 [index.html](./docs/index.html)。主页的「独立打开图鉴」会打开只显示图鉴的页面。
-- **独立图鉴**：下载 [demo/index.html](./docs/demo/index.html)，双击即可使用核心检视和对比功能。浏览器里的 GitHub 源文件页面不是可玩的预览。参考视频是可选链接，可能需要联网。
+- **独立图鉴**：下载 [demo/index.html](./docs/demo/index.html)，双击即可使用核心检视和对比功能；打开后左上角显示版本号。浏览器里的 GitHub 源文件页面不是可玩的预览。参考视频是可选链接，可能需要联网。
 - **推荐试法**：选 CS2 的「蝴蝶刀」，点「并排对比」，再给 B 选择「变体 2」。点进度条下方的「50%」快捷按钮，A 显示 2.05 秒，B 显示 2.25 秒；互换 A/B 后进度不变，选回相同动作后合并画面。
 
 ## 本地预览
@@ -38,7 +38,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 
 ## English
 
-The **interactive CS2 edition** contains **22 knife types**. Rotate the view, trigger equip and inspect animations, save favorites, and compare two clips side by side. Valorant is not included. This edition uses a neutral scene without the original panorama or catalog thumbnails.
+The **interactive CS2 edition** contains **22 knife types**. The downloaded viewer shows its version in the upper-left corner, even offline. Rotate the view, trigger equip and inspect animations, save favorites, and compare two clips side by side. Valorant is not included. This edition uses a neutral scene without the original panorama or catalog thumbnails.
 
 Open [`docs/index.html`](./docs/index.html) after extracting the repository, or visit the site once GitHub Pages is enabled. For a quick A/B test, pick the Butterfly Knife and compare its standard inspect with Variant 2. Use the 25%, 50%, and 75% buttons for quick comparisons. At 50%, the two actions are at 2.05 s and 2.25 s respectively.
 
