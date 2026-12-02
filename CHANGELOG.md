@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## v1.1.2 · 2026-12-02
+
+- README 加入醒目的[在线试玩入口](https://tb20171017-bit.github.io/fps-inspect-atlas/)，并保留离线单文件的使用说明。
+- The README now links directly to the [live demo](https://tb20171017-bit.github.io/fps-inspect-atlas/) and keeps the offline instructions.
+
 ## v1.1.1 · 2026-12-01
 
 - 下载后的单文件图鉴也会在左上角显示版本号，无需联网。

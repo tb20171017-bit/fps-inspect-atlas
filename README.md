@@ -1,6 +1,6 @@
 # FPS 刀具检视图鉴
 
-**当前版本 / Current version: `v1.1.1`** · [更新记录 / Changelog](./CHANGELOG.md) · [提交历史 / Commits](https://github.com/tb20171017-bit/fps-inspect-atlas/commits/main/)
+**当前版本 / Current version: `v1.1.2`** · **[在线试玩 / Play online](https://tb20171017-bit.github.io/fps-inspect-atlas/)** · [更新记录 / Changelog](./CHANGELOG.md) · [提交历史 / Commits](https://github.com/tb20171017-bit/fps-inspect-atlas/commits/main/)
 
 ## 项目简介
 
@@ -14,7 +14,7 @@
 
 ## 快速体验
 
-- **项目主页**：站点已启用时，从仓库右栏的 Pages 链接打开；也可本地打开 [index.html](./docs/index.html)。主页的「独立打开图鉴」会打开只显示图鉴的页面。
+- **项目主页**：直接进入 [在线试玩](https://tb20171017-bit.github.io/fps-inspect-atlas/)，无需安装或下载；也可在解压后打开 [docs/index.html](./docs/index.html)。主页的「打开交互图鉴」会进入专用试玩页面。
 - **独立图鉴**：下载 [demo/index.html](./docs/demo/index.html)，双击即可使用核心检视和对比功能；打开后左上角显示版本号。浏览器里的 GitHub 源文件页面不是可玩的预览。参考视频是可选链接，可能需要联网。
 - **推荐试法**：选 CS2 的「蝴蝶刀」，点「并排对比」，再给 B 选择「变体 2」。点进度条下方的「50%」快捷按钮，A 显示 2.05 秒，B 显示 2.25 秒；互换 A/B 后进度不变，选回相同动作后合并画面。
 
@@ -40,7 +40,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 
 The **interactive CS2 edition** contains **22 knife types**. The downloaded viewer shows its version in the upper-left corner, even offline. Rotate the view, trigger equip and inspect animations, save favorites, and compare two clips side by side. Valorant is not included. This edition uses a neutral scene without the original panorama or catalog thumbnails.
 
-Open [`docs/index.html`](./docs/index.html) after extracting the repository, or visit the site once GitHub Pages is enabled. For a quick A/B test, pick the Butterfly Knife and compare its standard inspect with Variant 2. Use the 25%, 50%, and 75% buttons for quick comparisons. At 50%, the two actions are at 2.05 s and 2.25 s respectively.
+[Play online](https://tb20171017-bit.github.io/fps-inspect-atlas/) without downloading, or open [`docs/index.html`](./docs/index.html) after extracting the repository. You can also open [`docs/demo/index.html`](./docs/demo/index.html) directly for offline use. For a quick A/B test, pick the Butterfly Knife and compare its standard inspect with Variant 2. Use the 25%, 50%, and 75% buttons for quick comparisons. At 50%, the two actions are at 2.05 s and 2.25 s respectively.
 
 This is an unofficial, non-commercial fan project. Its screenshot shows the interactive browser viewer, not a game recording. Game assets and trademarks belong to their respective rights holders.
 
