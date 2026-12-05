@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## v1.2.0 · 2026-12-05
+
+- 新增「切刀对比」：左右各选刀型和动作，共用秒表；动作先结束的一侧停在末帧。保留原检视 A/B 的按进度对比。此模式不含实机录像。
+- Compare two equip animations on one elapsed-seconds timeline. The shorter clip holds its final pose. Inspect A/B keeps its original percentage-based timing. No gameplay footage is included.
+
 ## v1.1.2 · 2026-12-02
 
 - README 加入醒目的[在线试玩入口](https://tb20171017-bit.github.io/fps-inspect-atlas/)，并保留离线单文件的使用说明。
