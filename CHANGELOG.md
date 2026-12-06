@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## v1.3.0 · 2026-12-06
+
+- 切刀对比支持分享链接：保存左右两把刀、各自的标准或变体动作和当前秒数，打开后暂停在同一位置。主页可直接打开截图里的 1.80 秒示例。
+- Share a paused equip comparison with both knives, their selected animations and the current time. Open the homepage example to jump straight to 1.80 s.
+
 ## v1.2.0 · 2026-12-05
 
 - 新增「切刀对比」：左右各选刀型和动作，共用秒表；动作先结束的一侧停在末帧。保留原检视 A/B 的按进度对比。此模式不含实机录像。

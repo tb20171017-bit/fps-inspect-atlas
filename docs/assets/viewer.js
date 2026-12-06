@@ -1,6 +1,6 @@
 (() => {
   "use strict";
-  async function mount(host, source, {signal} = {}) {
+  async function mount(host, source, {signal, fragment = ""} = {}) {
     const path = new URL(source, document.baseURI);
     let url = path.href;
     let object = null;
@@ -18,7 +18,10 @@
     frame.referrerPolicy = "no-referrer";
     frame.allowFullscreen = true;
     frame.allow = "fullscreen";
-    frame.src = url;
+    // Pass only a versioned comparison fragment to the viewer. The fragment
+    // is never part of the HTTP request; the viewer checks IDs and time bounds.
+    const share = /^#e1=[a-z0-9]{1,18},[0-9],[a-z0-9]{1,18},[0-9],(?:0|[1-9][0-9]{0,3})$/.exec(fragment);
+    frame.src = url + (share && share[0] === fragment ? fragment : "");
     host.replaceChildren(frame);
     return {frame, dispose() {frame.remove(); if (object) URL.revokeObjectURL(object);}};
   }
