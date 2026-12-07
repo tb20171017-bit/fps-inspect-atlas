@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## v1.4.0 · 2026-12-07
+
+- 新增「切刀时长总览」：22 款刀的 29 段切刀动画共用一条秒尺，可搜索、排序，任选两段打开暂停对比。时长含收刀段，不是实机测速。
+- Browse, sort and search 29 included equip animations for 22 knives on one common time scale. Choose any pair to open a paused comparison. Atlas durations include stow and are not gameplay timings.
+
 ## v1.3.0 · 2026-12-06
 
 - 切刀对比支持分享链接：保存左右两把刀、各自的标准或变体动作和当前秒数，打开后暂停在同一位置。主页可直接打开截图里的 1.80 秒示例。
