@@ -1,14 +1,14 @@
 # FPS 刀具检视图鉴
 
-**当前版本 / Current version: `v1.4.0`** · **[在线试玩 / Play online](https://tb20171017-bit.github.io/fps-inspect-atlas/)** · [更新记录 / Changelog](./CHANGELOG.md) · [提交历史 / Commits](https://github.com/tb20171017-bit/fps-inspect-atlas/commits/main/)
+**当前版本 / Current version: `v1.5.0`** · **[在线试玩 / Play online](https://tb20171017-bit.github.io/fps-inspect-atlas/)** · [更新记录 / Changelog](./CHANGELOG.md) · [提交历史 / Commits](https://github.com/tb20171017-bit/fps-inspect-atlas/commits/main/)
 
 ## 项目简介
 
 这是一个非官方的 **CS2 刀具检视图鉴**，在浏览器里查看 22 款刀型的切刀和检视动作。可以自由环视、收藏刀型，也可以比较同一把刀的检视变体，或按同一秒数看两把刀的切刀动作。无需安装，单文件可离线使用。
 
-![实际 3D 图鉴截图：流浪者匕首在 1.80 秒，弯刀已停在 1.10 秒末帧](./docs/assets/interactive-preview.jpg)
+![图鉴的动作分解：流浪者匕首和弯刀的六组并排姿态，弯刀较早到达末帧](./docs/assets/interactive-preview.jpg)
 
-图为交互图鉴的实际界面，不是游戏录屏。[打开图中的 1.80 秒对比](https://tb20171017-bit.github.io/fps-inspect-atlas/play.html#e1=nomad,0,falchion,0,1800)，无需手动选刀或拖动。
+图为交互图鉴的实际界面，不是游戏录屏。[打开图中同一组对比](https://tb20171017-bit.github.io/fps-inspect-atlas/play.html#e1=nomad,0,falchion,0,1800)，再点「动作分解」，无需手动选刀。
 
 本包只含 CS2；22 款刀型、检视与出刀数据沿用实机骨骼采样。交互预览使用中性场景，不含游戏场景全景或外观图集。
 
@@ -18,6 +18,7 @@
 - **独立图鉴**：下载 [demo/index.html](./docs/demo/index.html)，双击即可使用核心检视和对比功能；打开后左上角显示版本号。浏览器里的 GitHub 源文件页面不是可玩的预览。参考视频是可选链接，可能需要联网。
 - **切刀对比**：在「切刀对比」里为 A、B 各选一把刀和动作。试试 A 标准流浪者匕首、B 标准弯刀，把进度拖到约 1.8 秒：较短的弯刀停在末帧，流浪者匕首显示的是约 1.8 秒时的动作。在「复制此对比」里可以分享两把刀、各自的动作和当前秒数；打开链接会停在同一位置。这里看的是图鉴动画，不是实机录像。
 - **切刀时长总览**：在图鉴点「切刀时长总览」，用同一秒数刻度查看 22 款刀的 29 段标准与变体动作。可按名称或时长排序，搜索后把两段分别选作 A 和 B，直接打开暂停的对比。时长包含收刀段，不是实机测速。
+- **动作分解**：在「切刀对比」打开「动作分解」，把同一条时间轴上的多个姿态并排摊开。点任意一组，主画面会停在对应秒数。较短的动作到头后仍显示末帧。分镜来自当前图鉴，不是实机录屏。
 - **检视对比**：选 CS2 的「蝴蝶刀」，点「并排对比」，再给 B 选择「变体 2」。点进度条下方的「50%」快捷按钮，A 显示 2.05 秒，B 显示 2.25 秒；互换 A/B 后进度不变，选回相同动作后合并画面。
 
 ## 本地预览
@@ -47,6 +48,8 @@ The **interactive CS2 edition** contains **22 knife types**. The downloaded view
 **Compare equip timings:** Open 切刀对比 (Equip comparison) and select a knife and action for each side. Both animations run on the same elapsed-seconds clock; the shorter animation holds its last pose. Use 复制此对比 (Copy this comparison) to share the two selected knives, their actions and the current time. The link opens paused. [Try the 1.80 s example](https://tb20171017-bit.github.io/fps-inspect-atlas/play.html#e1=nomad,0,falchion,0,1800). This mode shows atlas animations, not gameplay footage.
 
 **Equip duration overview:** Open 切刀时长总览 to browse 29 included animations for all 22 knives against one seconds scale. Sort by duration or name, or search and pick two animations to open a paused A/B comparison. These atlas durations include stow and are not gameplay timings.
+
+**Equip storyboard:** Open 动作分解 in equip comparison to see paired poses sampled on the same elapsed-time scale. Select a pair to pause at that time. The shorter clip keeps its final pose. The thumbnails are rendered by the atlas, not taken from gameplay.
 
 This is an unofficial, non-commercial fan project. Its screenshot shows the interactive browser viewer, not a game recording. Game assets and trademarks belong to their respective rights holders.
 

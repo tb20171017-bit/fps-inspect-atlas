@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## v1.5.0 · 2026-12-08
+
+- 切刀对比新增「动作分解」：把两段动作在相同秒数的姿态并排展示，点一组姿态就能暂停定位。较短一侧到头后仍显示末帧。
+- Open the equip storyboard to see side-by-side poses at matching elapsed times. Select a pair to pause at that time; the shorter animation holds its last pose.
+
 ## v1.4.0 · 2026-12-07
 
 - 新增「切刀时长总览」：22 款刀的 29 段切刀动画共用一条秒尺，可搜索、排序，任选两段打开暂停对比。时长含收刀段，不是实机测速。

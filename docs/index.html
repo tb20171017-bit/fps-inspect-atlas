@@ -24,22 +24,22 @@
 <p class="eyebrow"><span class="signal" aria-hidden="true"></span> 游戏内动作档案 <span class="eyebrow-rule"></span> 01 / ATLAS</p>
 <h1 id="hero-title">FPS 刀具<br><em>检视图鉴</em></h1>
 <p class="lead">把一套游戏内检视动作拆开来看。播放原始采样，拖进度条看细节，再把两段动作放在一起对比。</p>
-<div class="hero-actions"><a class="btn primary" href="./play.html">打开交互图鉴 <span aria-hidden="true">↗</span></a><a class="btn secondary" href="./play.html#e1=nomad,0,falchion,0,1800">看 1.80 秒对比 <span aria-hidden="true">↗</span></a></div>
-<ul class="chips" aria-label="图鉴特性"><li>CS2 独立版</li><li class="version" data-release-version hidden></li><li>同步 A/B</li><li>切刀时长总览</li><li>切刀对比可分享</li><li>单文件可离线</li></ul>
+<div class="hero-actions"><a class="btn primary" href="./play.html">打开交互图鉴 <span aria-hidden="true">↗</span></a><a class="btn secondary" href="./play.html#e1=nomad,0,falchion,0,1800">打开示例对比 <span aria-hidden="true">↗</span></a></div>
+<ul class="chips" aria-label="图鉴特性"><li>CS2 独立版</li><li class="version" data-release-version hidden></li><li>同步 A/B</li><li>切刀时长总览</li><li>切刀动作分解</li><li>单文件可离线</li></ul>
 </div>
 <figure class="hero-visual">
-<img src="./assets/interactive-preview.jpg" width="1200" height="960" alt="交互图鉴截图：共享时间轴到 1.80 秒时，左侧流浪者匕首显示当前动作，右侧弯刀已停在 1.10 秒末帧。">
-<figcaption><span>实际图鉴界面 · 切刀对比 1.80 秒</span><span>FIG. 01</span></figcaption>
+<img src="./assets/interactive-preview.jpg" width="1200" height="960" alt="交互图鉴截图：流浪者匕首和弯刀在六个相同时间点的姿态；弯刀先到末帧。">
+<figcaption><span>实际图鉴界面 · 动作分解</span><span>FIG. 01</span></figcaption>
 </figure>
 </section>
 <section id="demo" class="demo section wrap" aria-labelledby="demo-title">
-<div class="section-heading"><div><p class="eyebrow">01 / PLAYABLE DEMO</p><h2 id="demo-title">自己拖一次进度条。</h2><p>这里运行的是 CS2 交互图鉴本身，不是录像。可以播放、暂停、逐段观察和同步对比。</p></div><a id="standalone-link" class="text-link" href="./play.html" target="_blank" rel="noopener">在新标签页打开 <span aria-hidden="true">↗</span></a></div>
+<div class="section-heading"><div><p class="eyebrow">01 / PLAYABLE DEMO</p><h2 id="demo-title">自己拖一次进度条。</h2><p>这里运行的是 CS2 交互图鉴本身，不是录像。切刀对比可打开「动作分解」，把两个动作在同一秒数的姿态并排看，再点选想暂停的位置。</p></div><a id="standalone-link" class="text-link" href="./play.html" target="_blank" rel="noopener">在新标签页打开 <span aria-hidden="true">↗</span></a></div>
 <div class="viewer" id="viewer">
 <div class="viewer-top"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span>检视图鉴 / 交互演示</span><span class="version" data-release-date>当前版</span></div>
 <div class="standby" id="demo-placeholder">
 <div class="standby-icon" aria-hidden="true"><img src="./assets/mark.svg" width="62" height="62" alt=""></div>
 <h3>看两把刀在同一秒怎么动</h3>
-<p>打开「切刀对比」，给 A 选标准流浪者匕首、B 选标准弯刀，拖到约 1.8 秒。弯刀已经停在末帧，流浪者匕首还没播完。</p>
+<p>用上方的示例打开切刀对比，再点「动作分解」。从头到尾的姿态可以一起看，也可以点选其中一组回到该时刻。</p>
 <div class="standby-actions"><button class="btn primary" id="load-demo" type="button" hidden aria-expanded="false" aria-controls="demo-host">载入可玩的演示 <span aria-hidden="true">▶</span></button><a class="btn secondary" href="./play.html" target="_blank" rel="noopener">直接打开 <span aria-hidden="true">↗</span></a></div>
 </div>
 <div id="demo-host" class="demo-host" hidden></div>
