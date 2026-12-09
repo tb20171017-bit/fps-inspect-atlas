@@ -6,6 +6,10 @@
     let object = null;
     if (path.protocol !== "file:") {
       if (path.origin !== location.origin) throw new Error("Unexpected demo origin");
+      // A refreshed wrapper should not combine its current version badge with
+      // an older standalone viewer still fresh in the browser cache.
+      const release = window.ATLAS_RELEASE?.version;
+      if (/^v\d+\.\d+\.\d+$/.test(release)) path.searchParams.set("v", release);
       const response = await fetch(path, {credentials: "same-origin", redirect: "error", signal});
       if (!response.ok) throw new Error("Demo unavailable");
       const bytes = await response.arrayBuffer();

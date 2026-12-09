@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## v1.6.0 · 2026-12-09
+
+- 切刀对比新增「区间循环与微调」：用当前时间标记起止点，让两边只循环同一小段；暂停时可按 ±1/60 秒微调。较短的动作仍停在末帧。
+- Equip comparison can loop a marked interval on the shared clock and nudge a paused pose by 1/60 s. Shorter animations still hold their final pose.
+
 ## v1.5.0 · 2026-12-08
 
 - 切刀对比新增「动作分解」：把两段动作在相同秒数的姿态并排展示，点一组姿态就能暂停定位。较短一侧到头后仍显示末帧。
