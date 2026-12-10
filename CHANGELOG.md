@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## v1.7.0 · 2026-12-10
+
+- 检视 A/B 可在默认的按进度对比与「按实际秒数」间切换。先结束的一边保留末帧；点击 A/B 时长条可直接定位各自的结束时刻。
+- Inspect A/B can alternate between normalized progress and a shared elapsed clock. The shorter animation holds its final pose, and each duration bar jumps to its own ending.
+
 ## v1.6.0 · 2026-12-09
 
 - 切刀对比新增「区间循环与微调」：用当前时间标记起止点，让两边只循环同一小段；暂停时可按 ±1/60 秒微调。较短的动作仍停在末帧。
