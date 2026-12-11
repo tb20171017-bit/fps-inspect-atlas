@@ -1,14 +1,14 @@
 # FPS 刀具检视图鉴
 
-**当前版本 / Current version: `v1.7.0`** · **[在线试玩 / Play online](https://tb20171017-bit.github.io/fps-inspect-atlas/)** · [更新记录 / Changelog](./CHANGELOG.md) · [提交历史 / Commits](https://github.com/tb20171017-bit/fps-inspect-atlas/commits/main/)
+**当前版本 / Current version: `v1.8.0`** · **[在线试玩 / Play online](https://tb20171017-bit.github.io/fps-inspect-atlas/)** · [更新记录 / Changelog](./CHANGELOG.md) · [提交历史 / Commits](https://github.com/tb20171017-bit/fps-inspect-atlas/commits/main/)
 
 ## 项目简介
 
 这是一个非官方的 **CS2 刀具检视图鉴**，在浏览器里查看 22 款刀型的切刀和检视动作。可以自由环视、收藏刀型，也可以比较同一把刀的检视变体，或按同一秒数看两把刀的切刀动作。无需安装，单文件可离线使用。
 
-![蝴蝶刀检视对比按同一秒数播放：标准动作 4.10 秒，变体 2 为 4.50 秒，两条时长条可点击](./docs/assets/interactive-preview.jpg)
+![对比收藏板并排预览两组对比：蝴蝶刀检视与流浪者匕首／弯刀切刀](./docs/assets/interactive-preview.jpg)
 
-图为交互图鉴的实际界面，不是游戏录屏。选蝴蝶刀的标准检视和变体 2，再开启「按实际秒数」。点击 A 的 4.10 秒末帧，可看到 B 在同一时刻还未结束。
+图为交互图鉴的实际界面，不是游戏录屏。「对比收藏板」保存两侧动作和暂停位置；重新打开网页后，可从缩略图找到那一组并接着看。
 
 本包只含 CS2；22 款刀型、检视与出刀数据沿用实机骨骼采样。交互预览使用中性场景，不含游戏场景全景或外观图集。
 
@@ -20,6 +20,7 @@
 - **切刀时长总览**：在图鉴点「切刀时长总览」，用同一秒数刻度查看 22 款刀的 29 段标准与变体动作。可按名称或时长排序，搜索后把两段分别选作 A 和 B，直接打开暂停的对比。时长包含收刀段，不是实机测速。
 - **动作分解**：在「切刀对比」打开「动作分解」，把同一条时间轴上的多个姿态并排摊开。点任意一组，主画面会停在对应秒数。较短的动作到头后仍显示末帧。分镜来自当前图鉴，不是实机录屏。
 - **区间循环与微调**：在切刀对比的进度条下展开「区间循环与微调」。拖到两处并分别点「设为起点」「设为终点」，然后点「循环此区间」。需要精看时可暂停，并用 ±1/60 秒按钮微调。
+- **对比收藏板**：在检视 A/B 或切刀对比中，停在想保存的地方，打开「对比收藏板」并点「收藏当前对比」。最多保留 12 组，仅保存在当前浏览器。打开收藏会暂停在原位；切刀区间标记也会恢复，不会自动播放。
 - **检视对比**：选 CS2 的「蝴蝶刀」，点「并排对比」，再给 B 选择「变体 2」。点进度条下方的「50%」快捷按钮，A 显示 2.05 秒，B 显示 2.25 秒；互换 A/B 后进度不变，选回相同动作后合并画面。点击「按实际秒数」则让两边从同一时刻取样，先结束的一边留在末帧；点 A/B 时长条可直接跳到对应末帧。再次点击切回按进度对比。
 
 ## 本地预览
@@ -30,7 +31,7 @@
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
 
-然后访问 `http://127.0.0.1:8000/`。收藏仅保存在当前浏览器中；本地单文件和托管站点的收藏不互通。
+然后访问 `http://127.0.0.1:8000/`。刀型收藏和对比收藏都只存在当前浏览器；本地单文件和托管站点不互通。浏览器禁止本地存储时，对比收藏仅在本次打开期间有效。
 
 ## 版本维护
 
@@ -45,6 +46,8 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 The **interactive CS2 edition** contains **22 knife types**. The downloaded viewer shows its version in the upper-left corner, even offline. Rotate the view, trigger equip and inspect animations, save favorites, and compare two clips side by side. Valorant is not included. This edition uses a neutral scene without the original panorama or catalog thumbnails.
 
 [Play online](https://tb20171017-bit.github.io/fps-inspect-atlas/) without downloading, or open [`docs/index.html`](./docs/index.html) after extracting the repository. You can also open [`docs/demo/index.html`](./docs/demo/index.html) directly for offline use. For a quick A/B test, pick the Butterfly Knife and compare its standard inspect with Variant 2. Use the 25%, 50%, and 75% buttons for quick comparisons. At 50%, the two actions are at 2.05 s and 2.25 s respectively.
+
+**Comparison board:** Pause an Inspect A/B or Equip comparison, open 对比收藏板, then select 收藏当前对比 (Save current comparison). Reopen any of up to 12 saved pairs at its exact paused position, with its selected actions, clock mode and any equip interval marks. The board is stored locally in this browser, never uploaded.
 
 **Compare inspect timings:** In a side-by-side inspect comparison, toggle 按实际秒数 (Elapsed seconds) to sample both clips at the same time. The shorter clip holds its final pose. Click either duration bar to jump to that clip’s ending. Toggle off to return to normalized progress.
 

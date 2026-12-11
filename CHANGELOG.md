@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## v1.8.0 · 2026-12-11
+
+- 「对比收藏板」最多保存 12 组可预览的检视或切刀对比。重新打开会恢复两侧动作和暂停时间，切刀的区间标记也会恢复；不上传、不自动播放。
+- Save up to 12 inspect or equip comparisons on a browser-local board with paired previews. Reopen the same actions, paused time and equip interval marks without autoplay.
+
 ## v1.7.0 · 2026-12-10
 
 - 检视 A/B 可在默认的按进度对比与「按实际秒数」间切换。先结束的一边保留末帧；点击 A/B 时长条可直接定位各自的结束时刻。
