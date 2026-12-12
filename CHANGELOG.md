@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## v1.9.0 · 2026-12-12
+
+- 「检视动作目录」可搜索、排序或筛选 22 款刀的 42 段检视动作。每段有三张可跳转的姿态预览，任选两段可直接打开同秒 A/B。
+- Browse 42 inspect clips across 22 knives. Search and filter, open one of three sampled poses at its exact time, or choose two clips for elapsed-time A/B.
+
 ## v1.8.0 · 2026-12-11
 
 - 「对比收藏板」最多保存 12 组可预览的检视或切刀对比。重新打开会恢复两侧动作和暂停时间，切刀的区间标记也会恢复；不上传、不自动播放。

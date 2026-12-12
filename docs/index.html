@@ -8,8 +8,8 @@
 <title>FPS 刀具检视图鉴 · 游戏内动画档案</title>
 <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./assets/style.css">
-<script src="./assets/release.js?v=v1.8.0" defer></script>
-<script src="./assets/viewer.js?v=v1.8.0" defer></script>
+<script src="./assets/release.js?v=v1.9.0" defer></script>
+<script src="./assets/viewer.js?v=v1.9.0" defer></script>
 <script src="./assets/main.js" defer></script>
 </head>
 <body>
@@ -25,26 +25,26 @@
 <h1 id="hero-title">FPS 刀具<br><em>检视图鉴</em></h1>
 <p class="lead">把一套游戏内检视动作拆开来看。播放原始采样，拖进度条看细节，再把两段动作放在一起对比。</p>
 <div class="hero-actions"><a class="btn primary" href="./play.html">打开交互图鉴 <span aria-hidden="true">↗</span></a><a class="btn secondary" href="./play.html#e1=nomad,0,falchion,0,1800">打开示例对比 <span aria-hidden="true">↗</span></a></div>
-<ul class="chips" aria-label="图鉴特性"><li>CS2 独立版</li><li class="version" data-release-version hidden></li><li>同步 A/B</li><li>切刀时长总览</li><li>切刀动作分解</li><li>区间循环</li><li>检视同秒对比</li><li>对比收藏板</li><li>单文件可离线</li></ul>
+<ul class="chips" aria-label="图鉴特性"><li>CS2 独立版</li><li class="version" data-release-version hidden></li><li>同步 A/B</li><li>切刀时长总览</li><li>切刀动作分解</li><li>区间循环</li><li>检视动作目录</li><li>检视同秒对比</li><li>对比收藏板</li><li>单文件可离线</li></ul>
 </div>
 <figure class="hero-visual">
-<img src="./assets/interactive-preview.jpg?v=v1.8.0" width="1200" height="960" alt="对比收藏板的两组并排缩略图：蝴蝶刀检视和流浪者匕首／弯刀切刀。">
-<figcaption><span>实际图鉴界面 · 对比收藏板</span><span>FIG. 01</span></figcaption>
+<img src="./assets/interactive-preview.jpg?v=v1.9.0" width="1200" height="960" alt="检视动作目录里，蝴蝶刀变体 2 的三个姿态及与标准检视的对比选择。">
+<figcaption><span>实际图鉴界面 · 检视动作目录</span><span>FIG. 01</span></figcaption>
 </figure>
 </section>
 <section id="demo" class="demo section wrap" aria-labelledby="demo-title">
-<div class="section-heading"><div><p class="eyebrow">01 / PLAYABLE DEMO</p><h2 id="demo-title">自己拖一次进度条。</h2><p>这里运行的是 CS2 交互图鉴本身，不是录像。打开示例对比，点「对比收藏板」→「收藏当前对比」。刷新后在同一浏览器打开收藏，流浪者匕首和弯刀仍停在 1.80 秒的那一刻。</p></div><a id="standalone-link" class="text-link" href="./play.html" target="_blank" rel="noopener">在新标签页打开 <span aria-hidden="true">↗</span></a></div>
+<div class="section-heading"><div><p class="eyebrow">01 / PLAYABLE DEMO</p><h2 id="demo-title">找一段动作，直接跳到想看的姿态。</h2><p>这里运行的是 CS2 交互图鉴，不是录像。载入后点「检视动作目录」，搜「蝴蝶刀」；点击任一姿态可跳到该秒数，或把标准检视和变体 2 分别选作 A、B。</p></div><a id="standalone-link" class="text-link" href="./play.html" target="_blank" rel="noopener">在新标签页打开 <span aria-hidden="true">↗</span></a></div>
 <div class="viewer" id="viewer">
 <div class="viewer-top"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span>检视图鉴 / 交互演示</span><span class="version" data-release-date>当前版</span></div>
 <div class="standby" id="demo-placeholder">
 <div class="standby-icon" aria-hidden="true"><img src="./assets/mark.svg" width="62" height="62" alt=""></div>
-<h3>看两把刀在同一秒怎么动</h3>
-<p>先在图鉴内打开「切刀对比」。想细看一小段，就用 50% 和 75% 快速定位，再分别设为起点和终点。</p>
+<h3>42 段检视动作，一处查找</h3>
+<p>从三个姿态开始看，也可以打开两个动作按同一秒比较。</p>
 <div class="standby-actions"><button class="btn primary" id="load-demo" type="button" hidden aria-expanded="false" aria-controls="demo-host">载入可玩的演示 <span aria-hidden="true">▶</span></button><a class="btn secondary" href="./play.html" target="_blank" rel="noopener">直接打开 <span aria-hidden="true">↗</span></a></div>
 </div>
 <div id="demo-host" class="demo-host" hidden></div>
 <div id="demo-toolbar" class="demo-toolbar" hidden><p>手机上也可用上方链接独立打开，获得更大的操作空间。</p><button class="text-link" id="close-demo" type="button">关闭演示</button></div>
-<p id="demo-error" class="demo-error" hidden>未能载入演示，请重试或下载单文件。 <a href="./demo/index.html?v=v1.8.0" download="FPS刀具检视图鉴-CS2版.html">下载 HTML</a></p>
+<p id="demo-error" class="demo-error" hidden>未能载入演示，请重试或下载单文件。 <a href="./demo/index.html?v=v1.9.0" download="FPS刀具检视图鉴-CS2版.html">下载 HTML</a></p>
 <p id="demo-status" class="sr" role="status" aria-live="polite"></p>
 </div>
 </section>
@@ -57,6 +57,6 @@
 </div>
 </section>
 </main>
-<footer class="wrap footer"><div><strong>FPS 刀具检视图鉴</strong><p>非官方游戏动画档案。游戏名称、商标及原游戏素材归各权利人所有。</p></div><a href="./demo/index.html?v=v1.8.0" download="FPS刀具检视图鉴-CS2版.html">下载原版 HTML ↓</a></footer>
+<footer class="wrap footer"><div><strong>FPS 刀具检视图鉴</strong><p>非官方游戏动画档案。游戏名称、商标及原游戏素材归各权利人所有。</p></div><a href="./demo/index.html?v=v1.9.0" download="FPS刀具检视图鉴-CS2版.html">下载原版 HTML ↓</a></footer>
 </body>
 </html>
